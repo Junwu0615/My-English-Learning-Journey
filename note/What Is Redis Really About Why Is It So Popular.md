@@ -128,9 +128,40 @@
 | enable | 启用 |
 | disable | 禁用 |
 | another option is to enable RDB snapshots | 另一个选项是启用 RDB 快照 |
-
-
-
+| we configure redis to take snapshots every few minutes | 我们配置 redis 每隔几分钟拍摄快照 |
+| on restart, redis loads the snapshot into memory | 重启时，redis 将快照加载到内存中 |
+| empty | 空的 |
+| this allows redis to come back with warm data instead of an empty cache | 这允许 redis 带着热数据回来，而不是一个空缓存 |
+| we accept losing the rights that happened after the last snapshot | 我们接受在最后一个快照之后发生的权利丢失 |
+| for a cache workload, this is usually a reasonable trade-off because the cache warms up quite quickly | 对于缓存工作负载来说，这通常是一个合理的权衡，因为缓存会很快变热 |
+| afford | 承受 |
+| when redis holds data we can't afford to lose, we turn on that "Penon file". | 当 redis 持有我们无法承受丢失的数据时，我们打开那个 "Penon file"。 |
+| common | 常见的 |
+| a common configuration is a pen only | 一个常见的配置是一个 pen only |
+| f-sync | ??? |
+| with append f-sync every sack | 每次 sack 都使用 append f-sync # ??? |
+| redis appends each write to a log on disk | redis 将每次写入追加到磁盘上的日志中 |
+| buffer | 缓冲区 |
+| flush | 刷新 |
+| roughly | 大约 |
+| the operating system flushes buffer right to disk roughly once per second | 操作系统大约每秒将缓冲区刷新到磁盘一次 |
+| at most | 最多 |
+| in a crash, we lost at most 1 second of data | 在崩溃中，我们最多丢失 1 秒的数据 |
+| stronger | 更强的 |
+| we can configure f-sync after every command for a stronger durability | 我们可以配置每个命令之后的 f-sync 以获得更强的耐久性 |
+| impact | 影响 |
+| throughput | 吞吐量 |
+| but that is much slower and has a big impact on throughput | 但那要慢得多，并且对吞吐量有很大影响 |
+| avoid | 避免 |
+| not critical | 不关键 | 
+| datasets | 数据集 |
+| most teams avoid that unless the datasets is small and latency is not critical | 大多数团队避免这种情况，除非数据集很小且延迟不关键 |
+| in practice | 实际上 |
+| whether | 是否 |
+| rather | 相当 |
+| whether rather | 是否相当 |
+| in practice, the real question is whether rather should hold critical state at all | 实际上，真正的问题是是否应该持有关键状态 |
+| or whether it should just be used as a cache | 或者它是否应该仅用作缓存 |
 
 
 
