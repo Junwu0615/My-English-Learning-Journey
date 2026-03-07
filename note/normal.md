@@ -1,3 +1,5 @@
+<a href='https://github.com/Junwu0615/My-English-Learning-Journey'><img alt='GitHub Views' src='https://views.whatilearened.today/views/github/Junwu0615/My-English-Learning-Journey.svg'>
+
 ### *Vocabulary Record*
 | English | Chinese |
 | -- | -- |
