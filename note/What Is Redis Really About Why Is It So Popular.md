@@ -148,6 +148,8 @@
 | at most | 最多 |
 | in a crash, we lost at most 1 second of data | 在崩溃中，我们最多丢失 1 秒的数据 |
 | stronger | 更强的 |
+| sync | 同步 |
+| ability | 能力 |
 | we can configure f-sync after every command for a stronger durability | 我们可以配置每个命令之后的 f-sync 以获得更强的耐久性 |
 | impact | 影响 |
 | throughput | 吞吐量 |
@@ -160,6 +162,8 @@
 | whether | 是否 |
 | rather | 相当 |
 | whether rather | 是否相当 |
+| whether rather or whether | 是否相当或是否 |
+| at all | 完全 |
 | in practice, the real question is whether rather should hold critical state at all | 实际上，真正的问题是是否应该持有关键状态 |
 | or whether it should just be used as a cache | 或者它是否应该仅用作缓存 |
 

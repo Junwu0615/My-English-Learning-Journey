@@ -22,16 +22,16 @@ Just to learn essential communication skills for the workplace, although this wa
 
 ### *⌛ History*
 | Event | Start | End |
-| :--: | :--: |:----:|
+| :--: | :--: |:--:|
 | What Is Redis Really About? Why Is It So Popular? | 2026-03-04 | - |
 
 <br>
 
 ### *🚀 Milestone*
-| Time | Years | Event | Description |
-| :--: | :--: | :--: | :--: |
-| May be university ( 2020 ) | 22 | TOEIC ≈ 400 | - | 
-| 2026-03-04 | 28 | I need english ability ! | learning begins this day |
-| 2026-12-31 | 28 | like this learning vibe | - |
-| 2027-12-31 | 29 | TOEIC ≈ 600 | - |
-| 2028-12-31 | 30 | TOEIC ≈ 800 | - |
+| Time | Years | Event | Description | Status |
+| :--: | :--: | :--: | :--: | :--: |
+| May be university ( 2020 ) | 22 | TOEIC ≈ 400 | - | ✅ | 
+| 2026-03-04 | 28 | I need english ability ! | learning begins this day | ✅ |
+| 2026-12-31 | 28 | like this learning vibe | - | - |
+| 2027-12-31 | 29 | TOEIC ≈ 600 | - | - |
+| 2028-12-31 | 30 | TOEIC ≈ 800 | - | - |
