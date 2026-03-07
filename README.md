@@ -20,9 +20,10 @@ Just to learn essential communication skills for the workplace, although this wa
 <br>
 
 ### *⌛ History*
-| Time | Event | Description |
-| :--: | :--: | :--: |
-| May be university (2020) | TOEIC ≈ 400 | - | 
-| 2026-03-04 | I need english ability ! | learning begins this day |
-| 2026-12-31 | like this learning vibe | - |
-| 2027-12-31 | TOEIC ≈ 600 | - |
+| Time | Years | Event | Description |
+| :--: | :--: | :--: | :--: |
+| May be university (2020) | 22 | TOEIC ≈ 400 | - | 
+| 2026-03-04 | 28 | I need english ability ! | learning begins this day |
+| 2026-12-31 | 28 | like this learning vibe | - |
+| 2027-12-31 | 29 | TOEIC ≈ 600 | - |
+| 2028-12-31 | 30 | TOEIC ≈ 800 | - |
