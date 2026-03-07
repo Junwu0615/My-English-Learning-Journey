@@ -5,10 +5,6 @@ Just to learn essential communication skills for the workplace, although this wa
 
 <br>
 
----
-
-<br>
-
 ### *📃 Symbol Table*
 | Event | Symbol |
 | :--: | :--: |
@@ -16,11 +12,15 @@ Just to learn essential communication skills for the workplace, although this wa
 
 <br>
 
----
-
-<br>
-
 ### *🗂️ Learning Sources & ✒️ Note List*
 - ### *[Normal 🚬](./note/Normal.md)*
 - ### *[ByteByteGo](https://www.youtube.com/@ByteByteGo)*
   - #### ⭐ [What Is Redis Really About? Why Is It So Popular?](./note/What%20Is%20Redis%20Really%20About%20Why%20Is%20It%20So%20Popular.md)
+
+<br>
+
+### *⌛ History*
+| Time | Event | Description |
+| :--: | :--: | :--: |
+| May be university (2020) | TOEIC ≈ 400 | ... | 
+| 2026-03-04 | Just Learning | - |
