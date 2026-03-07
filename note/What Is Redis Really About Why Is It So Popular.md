@@ -71,7 +71,18 @@
 | central | 核心 |
 | this trade-off is central to how teams use redis | 这种取捨是团队使用 redis 的核心 / 這種取捨是很核心 對於團隊使用 redis |
 | we'll come back to this | 我们稍后再回来讨论这个问题 |
+| expose | 暴露 |
+| directly | 直接地 |
 | third, redis is a key value store that exposes data structures directly | 第三，redis 是一个直接暴露数据结构的键值存储 |
+| a value in redis can be many things | redis 中的一个值可以是很多东西 |
+| it's can be a string | 它可以是一个字符串 |
+| a list, a hash | 一个列表，一个哈希 |
+| a set, a sort of set, or a stream | 一个集合，一个排序集合，或一个流 |
+| protocol | 協定 |
+| provides | 提供 |
+| specialized | 专门的 |
+| the protocal is small and simple, but redis provides many specialized commands for each data structure | 协议小而简单，但 redis 为每个数据结构提供了许多专门的命令 |
+| here's simple example of a counter | 这是一个计数器的简单示例 |
 
 
 
