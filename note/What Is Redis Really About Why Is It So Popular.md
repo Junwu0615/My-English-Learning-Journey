@@ -83,6 +83,55 @@
 | specialized | 专门的 |
 | the protocal is small and simple, but redis provides many specialized commands for each data structure | 协议小而简单，但 redis 为每个数据结构提供了许多专门的命令 |
 | here's simple example of a counter | 这是一个计数器的简单示例 |
+| increment | 增加 |
+| bump | 增加 |
+| atomically | 原子地 |
+| each command acts on a key | 每个命令作用于一个键 |
+| atomicity matters when multiple clients touch the same key | 当多个客户端触摸同一个键时，原子性很重要 |
+| atomic | 原子 |
+| because redis runs commands one at a time, increment completes as s single atomic step | 因为 redis 一次运行一个命令，所以增量完成作为一个单一的原子步骤 |
+| interfere | 干扰 |
+| multiple clients incrementing the same counter won't interfere with each other | 多个客户端增加同一个计数器不会相互干扰 |
+| move on | 继续 |
+| durability | 耐久性 |
+| now let's move on to persistent and durability | 现在让我们继续讨论持久性和耐久性 |
+| crash | 崩溃 |
+| because redis lives in memory, we need to plan for crashes | 因为 redis 生活在内存中，我们需要為崩溃做準備 |
+| different teams make different choices | 不同的团队做出不同的选择 |
+| turn off | 关闭 |
+| pure | 纯粹的 |
+| many teams run redis as a pure cache with persistence turned off | 许多团队将 redis 作为纯缓存运行，并关闭持久化 |
+| the database is the source of truth | 数据库是事实的来源 |
+| rights go to the database | 权利归数据库所有 |
+| redis only stores cached results | redis 只存储缓存结果 |
+| if redis crashes in this setup, we lose the cache | 如果 redis 在这种设置中崩溃，我们就会失去缓存 |
+| demand | 需求 |
+| the application rebuilds it on demand by quering the database | 应用程序通过查询数据库來重建它 |
+| treated | 对待 |
+| no important data is lost because we never treated redis as the source of truth | 没有重要数据丢失，因为我们从未将 redis 视为事实的来源 |
+| replicas | 副本 |
+| some teams skip this persistence but add replicas | 一些团队跳过这个持久化但添加了副本 |
+| primary | 基本的 |
+| the primary note handle all rights | 主要註釋所有權利 |
+| traffic | 流量 |
+| replicas handle read traffic | 副本处理读流量 |
+| if the primary dies, a replica is promoted to replace it | 如果主节点死了，一个副本被提升来替换它 |
+| failover | 故障转移 |
+| in this case, we may lose availability for a few second during failover | 在这种情况下，我们可能会在故障转移期间失去几秒钟的可用性 | 
+| but we preserve most of the cache data in memory on the replicas | 但我们在副本上保留了内存中的大部分缓存数据 |
+| overhand | 开销 |
+| trace | 跟踪 |
+| this trace this io overhead for memory overhand | 这种跟踪这种 io 开销的内存开销 |
+| footprint | 占用 |
+| each replica roughly doubles the memory footpint | 每个副本大约翻倍内存占用 |
+| option | 选项 |
+| enable | 启用 |
+| disable | 禁用 |
+| another option is to enable RDB snapshots | 另一个选项是启用 RDB 快照 |
+
+
+
+
 
 
 

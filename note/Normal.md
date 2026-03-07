@@ -46,3 +46,4 @@
 | more parmesan | 更多的帕尔米吉亚诺奶酪 |
 | oh my gosh | 哦我的天啊 |
 | you gays see it | 你们看到了吗 |
+| start-up | 新創公司 |
