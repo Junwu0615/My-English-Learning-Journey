@@ -6,7 +6,7 @@
 
 <br>
 
-### *Vocabulary Record*
+### *Vocabulary & Sentences*
 | English | Chinese |
 | -- | -- |
 | only handle strings | 只能處理字串 |
