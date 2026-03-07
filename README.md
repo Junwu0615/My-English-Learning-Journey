@@ -16,6 +16,7 @@ Just to learn essential communication skills for the workplace, although this wa
 - ### *[Normal 🚬](./note/Normal.md)*
 - ### *[ByteByteGo](https://www.youtube.com/@ByteByteGo)*
   - #### ⭐ [What Is Redis Really About? Why Is It So Popular?](./note/What%20Is%20Redis%20Really%20About%20Why%20Is%20It%20So%20Popular.md)
+    - #### [ 04:38 / 09:00 ] 
 
 <br>
 
