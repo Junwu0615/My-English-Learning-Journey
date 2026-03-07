@@ -22,5 +22,7 @@ Just to learn essential communication skills for the workplace, although this wa
 ### *⌛ History*
 | Time | Event | Description |
 | :--: | :--: | :--: |
-| May be university (2020) | TOEIC ≈ 400 | ... | 
-| 2026-03-04 | Just Learning | - |
+| May be university (2020) | TOEIC ≈ 400 | - | 
+| 2026-03-04 | Just learning | - |
+| 2026-12-31 | Like this learning vibe | - |
+| 2027-12-31 | TOEIC ≈ 600 | - |
