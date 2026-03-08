@@ -3,7 +3,7 @@
 ### *Vocabulary & Sentences*
 | English | Chinese |
 | -- | -- |
-| versatile | 很有彈性 |
+| versatile | 多功能的 |
 | various complex | 各種複雜的 |
 | diverse problems | 各種問題 |
 | unlike traditional | 不像傳統的 |

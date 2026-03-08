@@ -225,6 +225,38 @@
 | separate coordination service | 单独的协调服务 |
 | without adding a separate coordination service | 而不添加单独的协调服务 |
 | distributed | 分布式 |
-
-
-
+| nuances | 细微之处 |
+| dedicate | 专门的 |
+| entire | 整个的 |
+| entire video | 整个视频 |
+| there are many nuances here, so we dedicate an entire video to this topic | 这里有很多细微之处，所以我们专门为这个话题制作了一个完整的视频 |
+| so far | 到目前为止 |
+| so far, redis looks like a fast key value store | 到目前为止，redis 看起来像一个快速的键值存储 |
+| the data structure server part becomes powerful when we look at features like sort | 当我们查看诸如排序之类的功能时，数据结构服务器部分变得强大 |
+| leaderboard | 排行榜 |
+| leaderboard are a common example | 排行榜是一个常见的例子 |
+| maintains | 维护 |
+| order by | 通过...排序 |
+| a sort of set maintains items order by score | 一种集合通过分数维护项目顺序 |
+| we can insert a player with a score, update a score when it changes, query the top players, or look up a player's rank | 我们可以插入一个带有分数的玩家，在分数更改时更新分数，查询顶级玩家，或查看玩家的排名 |
+| this operation typically run in algorithmic time relative to the size of the set. | 这个操作通常相对于集合的大小运行在算法时间内。 |
+| this pattern generalizes well. | 这个模式很好地概括了。 |
+| we can build treading post lists, most active users, top sellers, and many other top end ranking problems on top of sort of set. | 我们可以在排序集合的基础上构建 treading post 列表、最活跃用户、顶级卖家和许多其他顶级排名问题。 |
+| wrap | 包裹 |
+| wrap up | 总结 |
+| let's wrap up | 让我们总结一下 |
+| redis is fast, predictable, and versatile. | redis 是快速、可预测和多功能的。 |
+| behavior | 行为 |
+| storage | 存储 |
+| delivers | 提供 |
+| single thread execution keeps behavior simple to reason about inmemory storage delivers very low latency | 单线程执行使行为简单易于理解，内存存储提供非常低的延迟 |
+| native | 原生的 |
+| native data | 原生数据 |
+| raw data | 原始数据 |
+| native data structure such as hashes and sort of sets | 原生数据结构，如哈希和排序集合 |
+| solve problems that would br clunky to implement in relational database | 解决在关系数据库中实现起来笨拙的问题 |
+| traffic | 流量 |
+| most teams start with a single instance at replicas for read traffic and availability | 大多数团队从一个单实例开始，在副本上处理读流量和可用性 |
+| then use client side sharding when they need more right throughput | 然后在需要更多权利吞吐量时使用客户端分片 |
+| fit | 适合 |
+| when we understand these trade-off around execution, persistence and data structure, redis fits cleanly into our system designs. | 当我们理解了围绕执行、持久性和数据结构的这些权衡时，redis 就能干净地融入我们的系统设计中。 |
