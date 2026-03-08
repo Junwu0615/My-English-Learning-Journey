@@ -166,7 +166,65 @@
 | at all | 完全 |
 | in practice, the real question is whether rather should hold critical state at all | 实际上，真正的问题是是否应该持有关键状态 |
 | or whether it should just be used as a cache | 或者它是否应该仅用作缓存 |
-
+| ephemeral | 短暂的 |
+| rely on | 依赖于 |
+| mainly for | 主要用于 |
+| many teams keep critical data in durable database and rely on redis mainly for caching and ephemeral state | 许多团队将关键数据保存在持久数据库中，并主要依赖 redis 进行缓存和临时状态 |
+| that cover persistence | 這涵盖了持久性 |
+| scale | 扩展 |
+| next, let's talk about scaling redis | 接下来，让我们谈谈扩展 redis |
+| most teams start with a single redis instance | 大多数团队从一个单一的 redis 实例开始 |
+| decent | 不错的 |
+| workloads | 工作负载 |
+| on decent hardware, a single nook can handle a large number of operations per second for many workloads | 在不错的硬件上，单个节点可以处理每秒大量的操作，适用于许多工作负载 |
+| bottle | 瓶子 |
+| neck | 脖子 |
+| bottleneck | 瓶颈 |
+| when read become the bottleneck, the first scaling step is to add replicas | 当读取成为瓶颈时，第一个扩展步骤是添加副本 |
+| ... | ... |
+| because of this | 因此 |
+| sharding | 分片 |
+| side | 方面 |
+| client side | 客户端方面 |
+| because of this, many teams prefer simple client side sharding for cache workloads | 因此，许多团队更喜欢简单的客户端分片来处理缓存工作负载 |
+| adopt | 采用 |
+| specific | 特定的 |
+| guarantees | 保证 |
+| and only adopt redis cluster when they needed specific guarantees | 并且只有在需要特定保证时才采用 redis 集群 |
+| now let's review some common redis workloads | 现在让我们回顾一些常见的 redis 工作负载 |
+| classic | 经典的 |
+| classic use case is caching | 经典的用例是缓存 |
+| a service checks redis before hitting the database | 服务在访问数据库之前检查 redis |
+| if there's a cache hit, we returns the value immediately | 如果有缓存命中，我们立即返回值 |
+| if there's a cache miss, we query the database, store the result in redis, and response to the client | 如果有缓存未命中，我们查询数据库，将结果存储在 redis 中，并响应客户端 |
+| strategy | 策略 |
+| over time, the cash fills up, we need a cleanup strategy | 随着时间的推移，现金填满了，我们需要一个清理策略 |
+| one approach is to set a time to live on each key | 一种方法是在每个键上设置生存时间 |
+| expire | 过期 |
+| cleaned up | 清理 |
+| after the ttl expires, the key stops being returned and is cleaned up lazily | ttl 过期后，键不再被返回，并且被懒惰地清理 |
+| approach | 方法 |
+| eviction | 驱逐 |
+| policy | 策略 |
+| anther approach is to configure a memery limit and eviction policy | 另一种方法是配置内存限制和驱逐策略 |
+| evicts | 驱逐 |
+| recently | 最近 |
+| least | 最少 |
+| so that redis evicts keys, for example, the least recently used one when memery is full | 以便当内存满时，redis 驱逐键，例如，最近最少使用的键 |
+| multiple | 多个 |
+| multiple service instances can share counters through redis | 多个服务实例可以通过 redis 共享计数器 |
+| represent | 代表 |
+| present | 呈现 |
+| we use atomic increment commands on keys that represent a user, an ip, or an api token. | 我们在代表用户、ip 或 api 令牌的键上使用原子增量命令。 |
+| lure | 诱饵 |
+| implement | 实现 |
+| algorithms | 算法 |
+| combined with ttls or lure scripts, we can implement various ray limiting algorithms | 结合 ttls 或 lure 脚本，我们可以实现各种射线限制算法 |
+| separate | 分开 |
+| coordination | 协调 |
+| separate coordination service | 单独的协调服务 |
+| without adding a separate coordination service | 而不添加单独的协调服务 |
+| distributed | 分布式 |
 
 
 
