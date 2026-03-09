@@ -29,3 +29,6 @@
 | mechanisms | 机制 |
 | dev diagram | 开发图 |
 | cancel | 取消 |
+| dismantle | 拆除 |
+| auto-dismantle | 自动拆除 |
+| acquire | 获取 |

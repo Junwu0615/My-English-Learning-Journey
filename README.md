@@ -17,14 +17,13 @@ Just to learn essential communication skills for the workplace, although this wa
 - ### *[🎮 Game](./note/Game.md)*
 - ### *[🏅 ByteByteGo](https://www.youtube.com/@ByteByteGo)*
   - #### ⭐ [What Is Redis Really About? Why Is It So Popular?](./note/What%20Is%20Redis%20Really%20About%20Why%20Is%20It%20So%20Popular.md)
-    - #### [ 07:18 / 09:00 ] 
 
 <br>
 
 ### *⌛ History*
 | Event | Start | End |
 | :--: | :--: |:--:|
-| What Is Redis Really About? Why Is It So Popular? | 2026-03-04 | - |
+| What Is Redis Really About? Why Is It So Popular? | 2026-03-04 | 2026-03-08 |
 
 <br>
 
